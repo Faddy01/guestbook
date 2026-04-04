@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Guestbook | IBM Cloud & Kubernetes</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-bracket">[</span>
+        <span class="logo-text">GUESTBOOK</span>
+        <span class="logo-bracket">]</span>
+      </div>
+      <div class="header-meta">
+        <span class="badge">Docker</span>
+        <span class="badge">Kubernetes</span>
+        <span class="badge">OpenShift</span>
+      </div>
+    </div>
+    <p class="subtitle">Containerized & Deployed on IBM Cloud · Built with Go</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <div class="form-label">
+        <span class="line"></span>
+        <span>SIGN THE BOOK</span>
+        <span class="line"></span>
+      </div>
+      <form id="guestbook-form">
+        <div class="field-group">
+          <label for="name">YOUR NAME</label>
+          <input type="text" id="name" name="name" placeholder="e.g. Fawad UL HAQ" autocomplete="off" required />
+        </div>
+        <div class="field-group">
+          <label for="message">YOUR MESSAGE</label>
+          <textarea id="message" name="message" rows="3" placeholder="Leave a message..." required></textarea>
+        </div>
+        <button type="submit" id="submit-btn">
+          <span class="btn-text">SUBMIT ENTRY</span>
+          <span class="btn-arrow">→</span>
+        </button>
+        <p id="status-msg"></p>
+      </form>
+    </section>
+
+    <section class="entries-section">
+      <div class="form-label">
+        <span class="line"></span>
+        <span>ALL ENTRIES</span>
+        <span class="line"></span>
+      </div>
+      <div id="entries-list">
+        <div class="loading">Loading entries<span class="dots">...</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Deployed with <strong>Docker + Kubernetes + OpenShift</strong> on IBM Cloud &nbsp;·&nbsp; IBM Developer Skills Network</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
