@@ -224,8 +224,8 @@ Verify certificate: [https://coursera.org/verify/P0DPQ1P9OC4O](https://coursera.
 
 **Fawad UL HAQ**
 
-- 🔗 [LinkedIn](https://linkedin.com/in/your-profile)
-- 🐙 [GitHub](https://github.com/your-username)
+- 🔗 [LinkedIn](https://linkedin.com/in/awad-ul-haq-9b80101b9)
+- 🐙 [GitHub](https://github.com/faddy01)
 - 🏅 [IBM Certificate](https://coursera.org/verify/P0DPQ1P9OC4O)
 
 ---
