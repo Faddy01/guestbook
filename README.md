@@ -14,7 +14,7 @@
 
 The Guestbook is a real-time, two-panel web interface where users can:
 - **Sign the guestbook** by submitting their name and a message
-- **View all entries** live without refreshing the page
+- **View all entries**; the list updates after you submit, without reloading the page
 
 The frontend is built with vanilla HTML/CSS/JS in an IBM Design Language–inspired aesthetic, and the backend is a lightweight Go HTTP server exposing a RESTful `/guestbook` API.
 
@@ -106,8 +106,8 @@ EXPOSE 3000
 ### Option 1 — Run with Go directly
 
 ```bash
-git clone https://github.com/Faddy01/Guestbook.git
-cd Guestbook
+git clone https://github.com/Faddy01/guestbook.git
+cd guestbook
 go mod init guestbook && go mod tidy
 go run main.go
 ```
@@ -183,9 +183,9 @@ The app will be accessible at the URL shown in the `HOST/PORT` column.
 [
   {
     "id": 1,
-    "name": "Fawad UL HAQ",
-    "message": "Deployed on IBM Cloud!",
-    "date": "2026-04-04"
+    "name": "Alice",
+    "message": "Great guestbook! Love the design.",
+    "date": "2026-04-01"
   }
 ]
 ```
