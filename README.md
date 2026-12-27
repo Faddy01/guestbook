@@ -22,26 +22,20 @@ The frontend is built with vanilla HTML/CSS/JS in an IBM Design Language–inspi
 
 ## 🏗️ Architecture
 
+```mermaid
+flowchart LR
+    U([Browser]) --> S["Service / Route"]
+    S --> P["Guestbook app<br/>3 pods"]
+
+    classDef user fill:#fff3cd,stroke:#b8860b,color:#333
+    classDef edge fill:#e0e7ff,stroke:#4f46e5,color:#1e1b4b
+    classDef app fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class U user
+    class S edge
+    class P app
 ```
-┌─────────────────────────────────────────────────────────┐
-│                     IBM Cloud / OpenShift               │
-│                                                         │
-│   ┌──────────────────────────────────────────────────┐  │
-│   │            Kubernetes Deployment (3 Replicas)    │  │
-│   │                                                  │  │
-│   │   ┌──────────────────────────────────────────┐   │  │
-│   │   │           Docker Container               │   │  │
-│   │   │                                          │   │  │
-│   │   │   ┌─────────────┐  ┌─────────────────┐  │   │  │
-│   │   │   │  Go Backend │  │  Static Frontend│  │   │  │
-│   │   │   │  (port 3000)│  │  HTML/CSS/JS    │  │   │  │
-│   │   │   └─────────────┘  └─────────────────┘  │   │  │
-│   │   └──────────────────────────────────────────┘   │  │
-│   └──────────────────────────────────────────────────┘  │
-│                         │                               │
-│              LoadBalancer Service / Route               │
-└─────────────────────────────────────────────────────────┘
-```
+
+Each pod runs one Go program that serves both the web page and the `/guestbook` API.
 
 ---
 
