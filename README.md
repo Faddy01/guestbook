@@ -231,11 +231,17 @@ Verify certificate: [https://coursera.org/verify/P0DPQ1P9OC4O](https://coursera.
 
 ## 👤 Author
 
-**Fawad UL HAQ**
+<div align="center">
 
-- 🔗 [LinkedIn](https://linkedin.com/in/fawad-ul-haq-9b80101b9)
-- 🐙 [GitHub](https://github.com/faddy01)
-- 🏅 [IBM Certificate](https://coursera.org/verify/P0DPQ1P9OC4O)
+### Fawad Ul Haq
+
+Cloud and DevOps Engineer
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://linkedin.com/in/fawad-ul-haq-9b80101b9)
+[![GitHub](https://img.shields.io/badge/GitHub-Faddy01-181717?style=for-the-badge&logo=github)](https://github.com/Faddy01)
+[![Certificate](https://img.shields.io/badge/IBM%20course-Certificate-054ADA?style=for-the-badge&logo=coursera&logoColor=white)](https://coursera.org/verify/P0DPQ1P9OC4O)
+
+</div>
 
 ---
 
