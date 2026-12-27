@@ -51,7 +51,7 @@ The frontend is built with vanilla HTML/CSS/JS in an IBM Design Language–inspi
 |---|---|
 | **Multi-stage Docker Build** | Go compiled in `golang:1.18`, binary copied to slim `ubuntu:18.04` |
 | **Docker Image Optimization** | Final image contains only the binary + static assets — no Go toolchain |
-| **Kubernetes Deployment** | 3 replicas with CPU/memory resource limits defined |
+| **Kubernetes Deployment** | 3 replicas; CPU/memory limits are set in `deployment.yaml` |
 | **Kubernetes Service** | `LoadBalancer` type to expose the app externally |
 | **OpenShift Route** | Automatic public URL via OpenShift Route resource |
 | **RESTful API** | `GET /guestbook` and `POST /guestbook` endpoints in Go |
@@ -67,7 +67,6 @@ guestbook/
 ├── Dockerfile           # Multi-stage Docker build
 ├── deployment.yaml      # Kubernetes Deployment + Service
 ├── openshift.yaml       # OpenShift Deployment + Service + Route
-├── .gitignore
 ├── README.md
 └── public/
     ├── index.html       # App shell
@@ -100,7 +99,7 @@ CMD ["./guestbook"]
 EXPOSE 3000
 ```
 
-**Why multi-stage?** The Go compiler and all build tools are discarded after Stage 1. The final image is only ~80MB vs ~800MB+ for a single-stage Go image.
+**Why multi-stage?** The Go compiler and all build tools are discarded after Stage 1. The final image holds only the binary and the static files, not the Go toolchain.
 
 ---
 
@@ -113,8 +112,8 @@ EXPOSE 3000
 ### Option 1 — Run with Go directly
 
 ```bash
-git clone https://github.com/your-username/guestbook.git
-cd guestbook
+git clone https://github.com/Faddy01/Guestbook.git
+cd Guestbook
 go mod init guestbook && go mod tidy
 go run main.go
 ```
@@ -199,6 +198,14 @@ The app will be accessible at the URL shown in the `HOST/PORT` column.
 
 ---
 
+## ⚠️ Known limits
+
+- Entries are kept in memory. They are lost on restart, and with 3 replicas each pod has its own list.
+- `ubuntu:18.04` and Go 1.18 are past end of support, and the container runs as root.
+- No automated tests.
+
+---
+
 ## 📜 Certificate
 
 This project was built as part of:
@@ -224,7 +231,7 @@ Verify certificate: [https://coursera.org/verify/P0DPQ1P9OC4O](https://coursera.
 
 **Fawad UL HAQ**
 
-- 🔗 [LinkedIn](https://linkedin.com/in/awad-ul-haq-9b80101b9)
+- 🔗 [LinkedIn](https://linkedin.com/in/fawad-ul-haq-9b80101b9)
 - 🐙 [GitHub](https://github.com/faddy01)
 - 🏅 [IBM Certificate](https://coursera.org/verify/P0DPQ1P9OC4O)
 
