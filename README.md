@@ -210,6 +210,8 @@ The app will be accessible at the URL shown in the `HOST/PORT` column.
 
 This project was built as part of:
 
+[![Coursera course certificate](docs/certificate.png)](https://coursera.org/verify/P0DPQ1P9OC4O)
+
 **[Introduction to Containers w/ Docker, Kubernetes & OpenShift](https://coursera.org/verify/P0DPQ1P9OC4O)**
 _Authorized by IBM · Offered through Coursera_
 
